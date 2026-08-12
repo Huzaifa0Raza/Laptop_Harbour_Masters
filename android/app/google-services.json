@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "33342773622",
+    "firebase_url": "https://testapp1-dd09f-default-rtdb.firebaseio.com",
+    "project_id": "testapp1-dd09f",
+    "storage_bucket": "testapp1-dd09f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33342773622:android:842ad56ae06cac42c6c257",
+        "android_client_info": {
+          "package_name": "com.example.laptop_harbor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDE8rvNVhkEmQiNMgPHqgGNio2m814S3xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
